@@ -2,3 +2,4 @@
 
 - [[Home]]
 - [[Tested Games]]
+- [[Launch Options]]

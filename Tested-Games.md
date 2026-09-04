@@ -1,7 +1,7 @@
 # Tested Games
 
-Games the add-on has been tried in. DLSSNR requires an **RTX 50-series** GPU, a recent NVIDIA
-driver, and **DLSS (Super Resolution) enabled in-game** — the pass runs off the DLSS-SR output.
+Games the add-on has been tried in. DLSSNR requires an **RTX 50-series or RTX 40-series** GPU
+(the model supports both; the add-on is tested on RTX 50 so far), a recent NVIDIA driver, and **DLSS (Super Resolution) enabled in-game** — the pass runs off the DLSS-SR output.
 
 **Status key:** ✅ working · ⚠️ works with caveats · 🧪 in testing · ❌ not working
 
