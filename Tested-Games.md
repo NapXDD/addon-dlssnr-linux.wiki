@@ -7,7 +7,7 @@ driver, and **DLSS (Super Resolution) enabled in-game** — the pass runs off th
 
 | Game | GPU / Driver | Proton | Status | Notes |
 |------|--------------|--------|--------|-------|
-| Wuthering Waves | RTX 50 / ≥ 616.56 | Experimental / GE | ✅ | ReShade loads and DLSSNR runs under Proton. Ships an anti-cheat (ACE) — third-party add-ons are used at your own risk. Enable DLSS in graphics settings; open ReShade (Home) → Add-ons → **DLSSNR Linux**, F10 to A/B. |
+| Wuthering Waves | RTX 5070 / 610.57.04 | Experimental / GE | ✅ | ReShade loads and DLSSNR runs under Proton. Ships an anti-cheat (ACE) — third-party add-ons are used at your own risk. Enable DLSS in graphics settings; open ReShade (Home) → Add-ons → **DLSSNR Linux**, F10 to A/B. |
 
 ## Contributing a result
 
